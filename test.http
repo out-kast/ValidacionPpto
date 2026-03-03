@@ -1,0 +1,30 @@
+### 1. Prueba Exitosa: Presupuesto alto
+# Debería devolver un 201 Created porque el monto supera lo solicitado
+POST http://localhost:4004/odata/v4/presupuesto/Presupuestos
+Content-Type: application/json
+
+{
+  "departamento": "IT",
+  "presupuestoTotal": 500000,
+  "consumido": 0,
+  "moneda": "USD"
+}
+
+###
+
+### 2. Prueba de Error: Presupuesto insuficiente
+# Debería devolver un 400 Bad Request con nuestro mensaje personalizado
+POST http://localhost:4004/odata/v4/presupuesto/Presupuestos
+Content-Type: application/json
+
+{
+  "departamento": "IT",
+  "presupuestoTotal": 5,
+  "consumido": 5,
+  "moneda": "USD"
+}
+
+###
+
+### 3. Consultar todos los presupuestos creados
+GET http://localhost:4004/odata/v4/presupuesto/Presupuestos

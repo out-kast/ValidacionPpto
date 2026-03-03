@@ -1,0 +1,25 @@
+{
+  "name": "validador-presupuesto",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "CE_PURCHASEREQUISITION_0001": {
+        "kind": "odata",
+        "model": "srv/external/CE_PURCHASEREQUISITION_0001"
+      }
+    }
+  }
+}

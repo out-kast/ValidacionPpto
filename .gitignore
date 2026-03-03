@@ -1,0 +1,5 @@
+node_modules/
+_out/
+gen/
+*.db
+.env
